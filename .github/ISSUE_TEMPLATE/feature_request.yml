@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest something new or better
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What would you like to do?
+      description: Describe the situation, not only the button. English or Indonesian are both fine.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could ZLa help?
+      description: If another player does this well, tell us which one.
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Before you send
+      options:
+        - label: I looked at the [roadmap](https://github.com/zeroo-crypto/ZLa/blob/main/ROADMAP.md) and the open issues.
+          required: true

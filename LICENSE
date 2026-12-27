@@ -1,0 +1,47 @@
+ZLa License
+Copyright (c) 2026 zeroo-crypto. All rights reserved.
+
+ZLa is free to use, but it is not open source.
+
+1. You may install and use ZLa free of charge, for personal use and at work.
+2. You may share unmodified copies of the ZLa installer or ZIP, free of charge,
+   with this license and the files in the "lisensi" folder included.
+3. You may not sell ZLa, change it, or publish changed versions of it. You may
+   not remove its name or copyright notices.
+4. You may not decompile or reverse engineer ZLa, except where the law allows
+   it, or as needed to use a changed version of the LGPL libraries below and to
+   debug such changes.
+5. ZLa includes work by others, listed in PIHAK-KETIGA.txt and
+   THIRD_PARTY_NOTICES.md. Each part keeps its own license, and nothing here
+   limits the rights those licenses give you. libmpv (libmpv-2.dll) and Qt
+   (Qt6*.dll) are under the GNU LGPL and sit in separate files. You may replace
+   them with your own compatible builds.
+6. Versions 0.1.0 and 0.2.0 were released under the GNU GPL version 3 or later.
+   This license does not change the rights people already have to them.
+7. ZLa is provided "as is", without warranty of any kind. As far as the law
+   allows, the author is not liable for any damage from using it.
+
+
+Lisensi ZLa (terjemahan)
+Hak cipta (c) 2026 zeroo-crypto. Semua hak dilindungi.
+
+ZLa gratis dipakai, tetapi kodenya tidak dibuka untuk umum.
+
+1. Anda boleh memasang dan memakai ZLa secara gratis, untuk pribadi maupun kerja.
+2. Anda boleh membagikan installer atau ZIP ZLa yang tidak diubah, secara gratis,
+   bersama lisensi ini dan isi folder "lisensi".
+3. Anda tidak boleh menjual ZLa, mengubahnya, atau menyebarkan versi ubahannya.
+   Nama dan catatan hak ciptanya tidak boleh dihapus.
+4. Anda tidak boleh membongkar kode ZLa, kecuali diizinkan hukum, atau diperlukan
+   untuk memakai pustaka LGPL di bawah yang sudah Anda ubah dan mencari
+   kesalahannya.
+5. ZLa berisi karya orang lain yang tercatat di PIHAK-KETIGA.txt. Masing-masing
+   tetap memakai lisensinya sendiri, dan lisensi ini tidak mengurangi hak Anda
+   dari sana. libmpv (libmpv-2.dll) dan Qt (Qt6*.dll) memakai GNU LGPL dan berada
+   di berkas terpisah. Anda boleh menggantinya dengan buatan Anda yang cocok.
+6. Versi 0.1.0 dan 0.2.0 dirilis dengan GNU GPL versi 3 atau yang lebih baru. Hak
+   yang sudah dimiliki orang atas versi itu tidak berubah.
+7. ZLa disediakan apa adanya, tanpa jaminan apa pun. Sejauh diizinkan hukum,
+   pembuatnya tidak menanggung kerugian dari pemakaiannya.
+
+Kalau kedua teks berbeda, yang berlaku teks bahasa Inggris.

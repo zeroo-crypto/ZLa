@@ -1,0 +1,51 @@
+PERANGKAT LUNAK PIHAK KETIGA DI ZLa
+===================================
+
+ZLa memakai karya orang lain di bawah ini. Terima kasih kepada semua pembuatnya.
+
+
+mpv / libmpv (libmpv-2.dll)
+---------------------------
+Hak cipta : (c) 2000-2026 pembuat mpv, MPlayer, dan mplayer2
+Lisensi   : GNU LGPL versi 3 (lihat LGPL-3.0.txt dan GPL-3.0.txt)
+Versi     : v0.42.0-269-gafd386480, paket
+            mpv-dev-lgpl-x86_64-20261210-git-afd386480c.7z, tidak diubah
+Paket     : https://github.com/zhongfly/mpv-winbuild/releases/tag/2026-12-10-afd386480c
+Kode mpv  : https://github.com/mpv-player/mpv/tree/afd386480
+Resepnya  : https://github.com/zhongfly/mpv-winbuild/tree/4b2acbd735
+            https://github.com/shinchiro/mpv-winbuild-cmake/tree/75033c1e5b
+libmpv berada di DLL terpisah, jadi boleh diganti dengan buatan Anda sendiri.
+
+Di dalam berkas itu ada pustaka lain, antara lain:
+FFmpeg (N-129786-g3166f4523, https://github.com/FFmpeg/FFmpeg/tree/3166f4523), libass,
+libplacebo, dav1d, FreeType, HarfBuzz, FriBidi, Fontconfig, libbluray,
+Little CMS, OpenAL Soft, OpenSSL, libcurl, LuaJIT/Lua, dan MuJS.
+mpv dan FFmpeg dibuat tanpa bagian GPL-nya, jadi x264, x265, Rubber Band, dan libdvdnav tidak
+ada di dalamnya. Daftar lengkap dan alamat kode sumbernya ada di resep di atas.
+
+
+Qt 6.12.1 (Qt6*.dll dan folder platforms, imageformats, qml, sqldrivers, tls)
+------------------------------------------------------------------------------------
+Hak cipta : (c) The Qt Company Ltd. dan para kontributornya
+Lisensi   : GNU LGPL versi 3 (lihat LGPL-3.0.txt dan GPL-3.0.txt)
+Kode      : https://download.qt.io/official_releases/qt/6.12/6.12.1/
+Qt dipakai tanpa diubah dan berada di DLL terpisah, jadi boleh diganti dengan buatan Anda sendiri.
+Daftar pustaka di dalam Qt: https://doc.qt.io/qt-6/licenses-used-in-qt.html
+
+
+Inter (huruf di tampilan ZLa)
+-----------------------------
+Hak cipta : (c) The Inter Project Authors (https://github.com/rsms/inter)
+Lisensi   : SIL Open Font License 1.1 (lihat LICENSE-Inter.txt)
+
+
+Microsoft Visual C++ Runtime (msvcp140*.dll, vcruntime140*.dll) dan d3dcompiler_47.dll
+-------------------------------------------------------------------------------------
+Hak cipta : (c) Microsoft Corporation
+Lisensi   : disebarkan sesuai ketentuan berkas yang boleh disebarluaskan (Distributable Code)
+            dari Microsoft Visual Studio dan Windows SDK
+
+
+LGPL versi 3 ditulis sebagai tambahan untuk GPL versi 3, jadi kedua teksnya disertakan.
+ZLa sendiri tidak memakai GPL. Lisensinya ada di LISENSI.txt.
+Kalau alamat kode sumber di atas tidak bisa dibuka lagi, minta di https://github.com/zeroo-crypto/ZLa/issues
