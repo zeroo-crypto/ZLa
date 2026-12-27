@@ -68,7 +68,7 @@ Tidak ingin memasang? Unduh berkas `.zip`, buka isinya ke folder mana saja, lalu
 Itu muncul karena ZLa belum punya sertifikat tanda tangan digital, yang harganya mahal. Kalau berkasnya memang dari halaman Releases ini, klik **More info**, lalu **Run anyway**. Untuk memastikan berkasnya utuh, cocokkan sidik jarinya dengan isi `SHA256SUMS.txt`:
 
 ```powershell
-Get-FileHash .\ZLa-0.2.1-windows-x64-installer.exe
+Get-FileHash .\ZLa-0.2.2-windows-x64-installer.exe
 ```
 
 </details>

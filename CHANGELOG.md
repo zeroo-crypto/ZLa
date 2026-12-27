@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.2.2 (27 December 2026)
+
+### Fixed
+
+- The original Windows corners no longer show behind ZLa's rounded corners.
+- Full screen now stays on after closing a video and after minimizing the window.
+- In a full screen library, Esc closes an open panel or search before leaving full screen.
+
+### Changed
+
+- Clicking outside the color, sound and video panel or the playlist closes it, and only one panel or menu can be open at a time.
+- Windows snapped to the side of the screen keep their rounded corners.
+
 ## 0.2.1 (27 December 2026)
 
 ### Fixed

@@ -71,7 +71,7 @@ Prefer not to install? Download the `.zip`, extract it anywhere, and run `zla.ex
 This appears because ZLa does not have a digital signature yet. Those certificates cost money. If you downloaded the file from this repository's Releases page, click **More info**, then **Run anyway**. To make sure the file is intact, compare its checksum with `SHA256SUMS.txt`:
 
 ```powershell
-Get-FileHash .\ZLa-0.2.1-windows-x64-installer.exe
+Get-FileHash .\ZLa-0.2.2-windows-x64-installer.exe
 ```
 
 </details>

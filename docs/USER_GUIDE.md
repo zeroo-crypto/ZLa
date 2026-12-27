@@ -2,7 +2,7 @@
 
 [Bahasa Indonesia](id/PANDUAN.md)
 
-This guide describes version 0.2.1. Version 0.1.0 works the same way, but its labels are in Indonesian. The [Indonesian guide](id/PANDUAN.md) shows them.
+This guide describes version 0.2.2. Version 0.1.0 works the same way, but its labels are in Indonesian. The [Indonesian guide](id/PANDUAN.md) shows them.
 
 ## Change the language
 

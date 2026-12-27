@@ -6,9 +6,9 @@ Only the [latest release](../../releases/latest) gets fixes.
 
 ## Report a flaw
 
-If the flaw could put users at risk, please do not describe it in a public issue. Open an issue titled "Security contact" without any details, and we will arrange a private way to talk.
+If the flaw could put users at risk, please do not describe it in a public issue. [Report it privately](https://github.com/zeroo-crypto/ZLa/security/advisories/new) instead. Only you and the maintainer can see that report.
 
-Please include later: the ZLa version, the steps to reproduce it, and what an attacker could do with it.
+Please include: the ZLa version, the steps to reproduce it, and what an attacker could do with it.
 
 Flaws in libmpv, FFmpeg or Qt should also be reported to those projects.
 
@@ -22,8 +22,8 @@ Flaws in libmpv, FFmpeg or Qt should also be reported to those projects.
 
 ## Check your download
 
-Releases are not digitally signed yet. Download ZLa only from this repository, and compare the checksum with `SHA256SUMS.txt`:
+Releases are not digitally signed yet. From 0.2.2 on, release files are locked: they cannot be replaced after they are published. Download ZLa only from this repository, and compare the checksum with `SHA256SUMS.txt`:
 
 ```powershell
-Get-FileHash .\ZLa-0.2.1-windows-x64-installer.exe
+Get-FileHash .\ZLa-0.2.2-windows-x64-installer.exe
 ```
