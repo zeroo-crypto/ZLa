@@ -44,23 +44,37 @@ Gambar kecil, cuplikan bergerak, pencarian, dan urutan. Video yang terakhir Anda
 | :---: | :---: |
 | ![Pustaka mode gelap dengan Lanjutkan menonton di atas](docs/images/library-dark.webp) | ![Pustaka mode terang](docs/images/library-light.webp) |
 
+### Kontrol dari kaca
+
+Geser slidernya, dan kenopnya berubah menjadi lensa. Menu tumbuh dari tombol yang Anda klik. Kacanya membelokkan video di belakangnya, gambar demi gambar.
+
+![Pratinjau: menggeser garis waktu dan volume, lalu membuka menu kecepatan](docs/images/preview-controls.webp)
+
+Kebeningannya Anda atur sendiri, dari buram sampai hampir tembus pandang, di **Pengaturan > Tampilan**. Gambar di halaman ini memakai yang paling bening. ZLa yang baru dipasang sedikit lebih buram.
+
+![Pratinjau: kaca berubah dari buram menjadi bening](docs/images/preview-glass.webp)
+
 ### Tetap menonton sambil mengerjakan hal lain
 
-Tekan **I** untuk pemutar mini yang selalu di atas jendela lain. Atau klik tombol kembali, dan videonya pindah ke sudut pustaka.
+Klik tombol kembali, dan videonya meluncur ke sudut pustaka sambil tetap jalan. Satu klik membesarkannya lagi.
 
-| Pemutar mini | Di sudut pustaka |
+![Pratinjau: video pindah ke sudut pustaka, lalu besar lagi](docs/images/preview-browse.webp)
+
+Atau tekan **I** untuk pemutar mini yang selalu di atas jendela lain, dan susun tontonan berikutnya di daftar putar.
+
+| Pemutar mini | Daftar putar |
 | :---: | :---: |
-| ![Pemutar mini dengan tombolnya](docs/images/mini-player.webp) | ![Video yang tetap jalan di sudut pustaka](docs/images/watch-while-browsing.webp) |
+| ![Pemutar mini dengan tombolnya](docs/images/mini-player.webp) | ![Panel daftar putar di samping video](docs/images/playlist.webp) |
 
 ### Atur gambar dan suaranya
 
 Mulai dari preset atau geser sendiri. Tahan **Bandingkan** untuk melihat warna aslinya.
 
-| Warna | Suara |
+![Pratinjau: mengubah saturasi dan kontras, lalu membandingkan dengan aslinya](docs/images/preview-color.webp)
+
+| Suara | Bentuk gambar dan kontrol teliti |
 | :---: | :---: |
-| ![Panel warna dengan preset cerah](docs/images/color.webp) | ![Panel suara dengan equalizer 10 pita](docs/images/sound.webp) |
-| **Bentuk gambar dan kontrol teliti** | **Daftar putar** |
-| ![Panel video dengan potong, perbesar, putar, dan cermin](docs/images/picture-shape.webp) | ![Panel daftar putar di samping video](docs/images/playlist.webp) |
+| ![Panel suara dengan equalizer 10 pita](docs/images/sound.webp) | ![Panel video dengan potong, perbesar, putar, dan cermin](docs/images/picture-shape.webp) |
 
 ### Sesuaikan tampilannya
 
@@ -123,22 +137,20 @@ Daftar lengkapnya ada di [panduan](docs/id/PANDUAN.md).
 
 Kebutuhan: Windows 10 (1809 atau lebih baru) atau Windows 11, 64-bit. RAM minimum yang ditargetkan 6 GB.
 
-1. Buka [rilis terbaru](../../releases/latest) dan unduh `ZLa-0.3.0-windows-x64-installer.exe`.
+1. Buka [rilis terbaru](../../releases/latest) dan unduh `ZLa-…-windows-x64-installer.exe`.
 2. Jalankan berkasnya dan ikuti langkahnya. Tidak perlu izin administrator.
 
 **Sudah punya ZLa?** Tutup ZLa, lalu jalankan installer yang baru. Pustaka, riwayat, dan setelan Anda tetap ada.
-
-**Tidak ingin memasang?** Unduh berkas `.zip`, buka isinya ke folder mana saja, lalu jalankan `zla.exe`.
 
 <details>
 <summary><b>Windows menampilkan "Windows protected your PC"?</b></summary>
 
 <br>
 
-Itu muncul karena ZLa belum punya sertifikat tanda tangan digital, yang harus dibeli. Kalau berkasnya memang dari halaman Releases ini, cocokkan dulu sidik jarinya dengan isi `SHA256SUMS.txt` untuk memastikan berkasnya utuh:
+Itu muncul karena ZLa belum punya sertifikat tanda tangan digital, yang harus dibeli. Kalau berkasnya memang dari halaman Releases ini, pastikan dulu berkasnya utuh. Perintah ini menampilkan sidik jarinya, yang harus sama dengan `sha256` di samping berkas itu di halaman Releases:
 
 ```powershell
-Get-FileHash .\ZLa-0.3.0-windows-x64-installer.exe
+Get-FileHash .\ZLa-*-installer.exe
 ```
 
 Kalau sama, klik **More info**, lalu **Run anyway**.

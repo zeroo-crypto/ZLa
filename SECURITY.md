@@ -23,8 +23,8 @@ Flaws in libmpv, FFmpeg or Qt should also be reported to those projects.
 
 ## Check your download
 
-Releases are not digitally signed yet. From 0.2.2 on, release files are locked: they cannot be replaced after they are published. Download ZLa only from this repository, and compare the checksum with `SHA256SUMS.txt`:
+Releases are not digitally signed yet. From 0.2.2 on, release files are locked: they cannot be replaced after they are published. Download ZLa only from this repository, and compare the checksum with the `sha256` shown next to the file on the Releases page:
 
 ```powershell
-Get-FileHash .\ZLa-0.3.0-windows-x64-installer.exe
+Get-FileHash .\ZLa-*-installer.exe
 ```

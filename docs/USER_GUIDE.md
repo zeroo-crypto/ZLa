@@ -172,6 +172,6 @@ Settings, library and history are stored only on your PC, in `%LOCALAPPDATA%\ZLa
 | The video stutters or looks broken | Change **Settings > Playback > Hardware decoding**, and update your graphics driver |
 | The interface feels slow | Turn off the glass effect in **Settings > Appearance** |
 | A video in a network folder does not open | First open that folder in File Explorer until you can see its contents |
-| ZLa is missing from "Open with" | Install it with the installer, not the ZIP |
+| ZLa is missing from "Open with" | Install ZLa again with the installer |
 
 Still stuck? [Open an issue](https://github.com/zeroo-crypto/ZLa/issues/new/choose).

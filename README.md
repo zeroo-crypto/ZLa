@@ -44,23 +44,37 @@ Thumbnails, moving previews, search and sorting. The video you were watching wai
 | :---: | :---: |
 | ![Library in dark mode, with continue watching at the top](docs/images/library-dark.webp) | ![Library in light mode](docs/images/library-light.webp) |
 
+### Controls made of glass
+
+Drag a slider, and its knob turns into a lens. Menus grow out of the button you clicked. The glass bends the video behind it, frame by frame.
+
+![Preview: dragging the timeline and the volume, then opening the speed menu](docs/images/preview-controls.webp)
+
+You decide how clear it is, from frosted to almost see-through, in **Settings > Appearance > Transparency**. The pictures on this page use the clearest setting. A new ZLa starts a little more frosted.
+
+![Preview: changing the glass from frosted to clear](docs/images/preview-glass.webp)
+
 ### Keep watching while you do something else
 
-Press **I** for a mini player that stays above other windows. Or click the back button, and the video moves to the corner of the library.
+Click the back button, and the video glides to the corner of the library and keeps playing. One click makes it big again.
 
-| Mini player | In the corner of the library |
+![Preview: the video moves to the corner of the library and back](docs/images/preview-browse.webp)
+
+Or press **I** for a mini player that stays above other windows, and line up what comes next in a playlist.
+
+| Mini player | Playlists |
 | :---: | :---: |
-| ![The mini player with its buttons](docs/images/mini-player.webp) | ![A video playing in the corner of the library](docs/images/watch-while-browsing.webp) |
+| ![The mini player with its buttons](docs/images/mini-player.webp) | ![Playlist panel next to a video](docs/images/playlist.webp) |
 
 ### Adjust the picture and the sound
 
 Start from a preset or move the sliders. Hold **Compare** to see the original colors again.
 
-| Color | Sound |
+![Preview: changing the saturation and contrast, then comparing with the original](docs/images/preview-color.webp)
+
+| Sound | Shape and precise control |
 | :---: | :---: |
-| ![Color panel with the Vivid preset](docs/images/color.webp) | ![Sound panel with a 10-band equalizer](docs/images/sound.webp) |
-| **Shape and precise control** | **Playlists** |
-| ![Video panel with crop, zoom, rotate and flip](docs/images/picture-shape.webp) | ![Playlist panel next to a video](docs/images/playlist.webp) |
+| ![Sound panel with a 10-band equalizer](docs/images/sound.webp) | ![Video panel with crop, zoom, rotate and flip](docs/images/picture-shape.webp) |
 
 ### Make it yours
 
@@ -121,22 +135,20 @@ The [user guide](docs/USER_GUIDE.md#keyboard-shortcuts) lists them all.
 
 You need Windows 10 (1809 or later) or Windows 11, 64-bit. The minimum RAM we aim for is 6 GB.
 
-1. Open the [latest release](../../releases/latest) and download `ZLa-0.3.0-windows-x64-installer.exe`.
+1. Open the [latest release](../../releases/latest) and download `ZLa-…-windows-x64-installer.exe`.
 2. Run it and follow the steps. No administrator rights needed.
 
 **Updating?** Close ZLa and run the new installer. Your library, history and settings stay.
-
-**Prefer not to install?** Download the `.zip`, extract it anywhere, and run `zla.exe`.
 
 <details>
 <summary><b>Windows says "Windows protected your PC"?</b></summary>
 
 <br>
 
-This appears because ZLa does not have a digital signature yet. Those certificates cost money. If you downloaded the file from this repository's Releases page, first compare its checksum with `SHA256SUMS.txt` to make sure it is intact:
+This appears because ZLa does not have a digital signature yet. Those certificates cost money. If you downloaded the file from this repository's Releases page, first make sure it is intact. This command prints its checksum, which should match the `sha256` shown next to the file on the Releases page:
 
 ```powershell
-Get-FileHash .\ZLa-0.3.0-windows-x64-installer.exe
+Get-FileHash .\ZLa-*-installer.exe
 ```
 
 If they match, click **More info**, then **Run anyway**.

@@ -167,4 +167,4 @@ Setelan, pustaka, dan riwayat hanya disimpan di laptop Anda, di folder `%LOCALAP
 | Video patah-patah atau gambarnya rusak | Ubah **Pengaturan > Pemutaran > Dekode perangkat keras**, dan perbarui driver kartu grafis |
 | Tampilan terasa berat | Matikan efek kaca di **Pengaturan > Tampilan** |
 | Video dari folder jaringan tidak terbuka | Buka dulu foldernya di File Explorer sampai isinya terlihat |
-| ZLa tidak ada di "Buka dengan" | Pasang lewat installernya, bukan ZIP |
+| ZLa tidak ada di "Buka dengan" | Pasang ulang ZLa lewat installernya |
