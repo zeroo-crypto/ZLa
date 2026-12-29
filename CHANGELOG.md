@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1 (29 December 2026)
+
+### Changed
+
+- Releases now contain only the installer. The checksum is shown next to it on the Releases page. ZLa itself works the same as 0.3.0.
+
 ## 0.3.0 (29 December 2026)
 
 ### Added
