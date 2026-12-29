@@ -1,5 +1,38 @@
 # Changelog
 
+## 0.3.0 (29 December 2026)
+
+### Added
+
+- **Mini player**: press I, and the ZLa window shrinks to a corner of the screen and stays above other windows.
+- **Watch while you browse**: the back button now keeps the video playing in the corner of the library.
+- **The window follows the video**: it takes the shape of the video, so there are no black bars around it. Upright phone videos get an upright window with smaller controls.
+- **Picture shape**: aspect ratio, crop, zoom, rotate, flip, and removing jagged lines.
+- **Playlists**: several playlists with names, shuffle, repeat all, search, and M3U, M3U8 and XSPF files.
+- **One window**: videos opened from File Explorer play in the ZLa that is already open. The installer can also add "Add to ZLa playlist" to the File Explorer menu.
+- **Chapters** in a list and on the timeline, and **Ctrl+G** to go to a time you type.
+- Media keys on keyboards and headsets work while ZLa is behind other windows.
+- Four skip lengths, speed steps of 0.05, moving and resizing subtitles from the keyboard, and hiding ZLa instantly with Ctrl+H.
+- Shortcuts can use Ctrl, Alt and Shift.
+
+### Changed
+
+- Glass now bends and reflects what is behind it, in the player, the library, menus and Settings. You can still turn it off or make it clearer in **Settings > Appearance**.
+- Settings open inside the main window instead of a separate one.
+- Spacing, outlines and dividers are the same everywhere, and stay sharp at 125% and 150% display scaling.
+- Changing the theme, removing a video and closing a video now move or fade instead of jumping.
+- Videos up to 4K30 use less memory when you continue them from the middle.
+
+### Fixed
+
+- Thumbnails of videos filmed upright on a phone lay on their side. To redo the old ones, clear them in **Settings > Library folders**.
+- ASS subtitles sometimes stayed hidden while the video was paused.
+
+### Good to know
+
+- Flipping a video sideways or upside down makes the graphics chip work harder: 44% instead of 22% for 1080p60 on the test laptop.
+- Playlist files can hold addresses from anyone, so ZLa skips the ones that are not videos and network computers you have not used before.
+
 ## 0.2.2 (27 December 2026)
 
 ### Fixed

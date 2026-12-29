@@ -21,8 +21,8 @@ body:
     id: version
     attributes:
       label: ZLa version
-      description: "In the app: Pengaturan > Tentang (Settings > About)"
-      placeholder: "0.2.2"
+      description: "In the app: Settings > About (Pengaturan > Tentang)"
+      placeholder: "0.3.0"
     validations:
       required: true
   - type: dropdown

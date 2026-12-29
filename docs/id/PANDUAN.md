@@ -2,7 +2,7 @@
 
 [English](../USER_GUIDE.md)
 
-Panduan ini memakai label bahasa Indonesia.
+Panduan ini untuk versi 0.3.0 dan memakai label bahasa Indonesia.
 
 ## Mengganti bahasa
 
@@ -13,7 +13,7 @@ Bahasa juga ditanyakan di installer dan di kotak sambutan saat ZLa pertama kali 
 ## Membuka video
 
 - Seret video ke jendela ZLa, atau tekan **Ctrl+O**.
-- Dari File Explorer: klik kanan videonya, **Buka dengan**, lalu **ZLa**.
+- Dari File Explorer: klik kanan videonya, **Buka dengan**, lalu **ZLa**. Kalau ZLa sudah terbuka, videonya diputar di jendela yang sama. Beberapa berkas yang dibuka bersamaan menjadi satu daftar putar.
 - Dari internet atau folder jaringan: tekan **Ctrl+L** dan tempel alamatnya.
 - Dari TV box, NAS, atau komputer lain (DLNA): tombol **+** di pustaka, lalu **Perangkat jaringan…**.
 
@@ -37,11 +37,51 @@ Video baru di folder itu muncul sendiri. Menghapus video dari pustaka tidak meng
 - **Cuplikan bergerak**: arahkan kursor ke gambar videonya.
 - **Klik kanan** sebuah video untuk menambahkannya ke daftar putar, menandainya sudah ditonton, atau membuka lokasinya.
 
+## Daftar putar
+
+Buka panelnya lewat tombol daftar di pemutar, atau **... > Daftar putar** di pustaka.
+
+- **Menambah video**: klik kanan videonya di pustaka, atau pilih **Tambahkan ke daftar putar ZLa** di File Explorer. Di Windows 11 letaknya di **Tampilkan opsi lainnya**.
+- **Memutar beberapa berkas**: pilih sekaligus di jendela **Ctrl+O**, atau seret ke ZLa. Urutannya menurut nama.
+- **Acak dan Ulangi semua**: dua tombol bulat di atas panel. Acak memutar semua video sekali sebelum mengulang.
+- **Beberapa daftar**: klik nama di atas panel untuk berganti, membuat, menamai, atau menghapus daftar. Daftar yang pertama, **Daftar putar**, diisi ulang setiap kali Anda membuka beberapa berkas. Yang Anda beri nama tidak diubah.
+- **Cari**: kotaknya muncul kalau isinya 8 video atau lebih.
+- **Berkas daftar putar**: pakai **Buka berkas daftar…** dan **Simpan ke berkas…** di menu yang sama, atau seret berkasnya ke ZLa. ZLa membaca M3U, M3U8, dan XSPF, paling besar 4 MB dan 10.000 video.
+
+Berkas daftar dari orang lain diperiksa dulu. Alamat yang bukan video, dan komputer jaringan yang belum pernah Anda pakai di ZLa, dilewati, dan ZLa memberi tahu jumlahnya. Kata sandi di dalam alamat tidak pernah disimpan.
+
 ## Tombol di pemutar
 
 - **Segitiga ganda**: video sebelumnya dan berikutnya. Urutannya mengikuti daftar putar, pustaka, atau folder videonya. Kalau videonya sudah berjalan lebih dari 3 detik, tombol "sebelumnya" kembali ke awal video dulu.
 - **Panah melingkar berangka**: mundur dan maju beberapa detik. Jumlah detiknya diatur di **Pengaturan > Pemutaran**. Di jendela yang sempit tombol ini tidak ditampilkan, tetapi panah di keyboard tetap bekerja.
+- **Waktu di kiri**: klik, atau tekan **Ctrl+G**, untuk mengetik waktu yang dituju, misalnya `1:23:45`, `2:30`, atau `90` (detik).
+- **Ikon buku** di kanan atas: daftar bab (bagian-bagian video). Hanya muncul kalau videonya punya bab, yang juga ditandai di garis waktu.
+- **Kecepatan**: pilih dari menunya, atau pakai tanda kurang dan tambah di atasnya untuk langkah 0,05. Klik dua kali angkanya untuk kembali normal.
 - **Waktu di kanan**: klik untuk berganti antara sisa waktu dan panjang video.
+
+## Pemutar mini
+
+Klik tombol pemutar mini di kanan atas, atau tekan I. Jendela ZLa mengecil ke sudut layar dan tetap di atas jendela lain, dan videonya terus berjalan. Seret untuk memindahkannya, atau tarik tepinya untuk mengubah ukurannya. Tempat dan ukurannya diingat.
+
+Arahkan kursor ke jendelanya untuk melihat tombolnya. Klik dua kali, atau tekan I lagi, untuk kembali ke ukuran semula.
+
+## Menonton sambil mencari video lain
+
+Klik tombol kembali di kiri atas pemutar. Pustaka terbuka, dan videonya tetap berjalan di sudut kanan bawah.
+
+Arahkan kursor ke video kecil itu untuk melihat tombolnya. Tanda silang menghentikan video. Tombol di kanan atasnya, klik dua kali, atau klik video yang sama di pustaka membuatnya besar lagi. Video lain yang diklik langsung menggantikannya. Selama video yang lebih besar dari 1080p diputar seperti ini, gambar kecil baru menunggu dulu.
+
+## Memutar, memotong, dan memperbesar gambar
+
+Buka panel **Warna, suara, dan video**, pilih **Video**, lalu klik **Bentuk gambar**.
+
+- **Rasio** (perbandingan lebar dan tinggi): untuk video yang tampak gepeng atau melar.
+- **Potong**: potong gambarnya ke bentuk tertentu, misalnya 16:9, atau pilih **Per sisi…** untuk mengatur tiap tepinya. Berguna untuk membuang garis hitam.
+- **Zoom**: 50% sampai 400%. Klik dua kali angkanya untuk kembali ke 100%.
+- **Putar dan cermin**: untuk video yang direkam miring atau terbalik.
+- **Hapus garis gerigi**: untuk rekaman TV lama dan DVD. Pilihan ini hanya untuk video yang sedang diputar. Yang di **Pengaturan > Pemutaran** berlaku untuk semua video.
+
+Jendela dan pemutar mini mengikuti bentuk yang baru, dan gambar yang disimpan sama dengan yang terlihat (tanpa zoomnya). Video berikutnya mulai dengan bentuk aslinya.
 
 ## Mengganti tampilan
 
@@ -52,24 +92,45 @@ Buka **Pengaturan > Tampilan**. Pilih salah satu tema siap pakai, atau atur send
 | Tombol | Guna |
 | --- | --- |
 | Spasi | Putar atau jeda |
-| ← dan → | Mundur dan maju |
+| ← dan → | Mundur dan maju, 10 detik kalau tidak diubah |
+| Shift+← dan Shift+→ | Lompatan pendek, 3 detik |
+| Ctrl+← dan Ctrl+→ | Lompatan panjang, 1 menit |
+| Ctrl+Shift+← dan Ctrl+Shift+→ | Lompatan terpanjang, 5 menit |
+| Page Up dan Page Down | Bab sebelumnya dan berikutnya |
+| Ctrl+G | Lompat ke waktu |
 | ↑ dan ↓ | Volume |
 | M | Bisukan |
-| F | Layar penuh |
+| F atau F11 | Layar penuh |
+| I | Pemutar mini |
 | Koma dan Titik | Bingkai sebelumnya dan berikutnya |
 | R | Ulang A-B: tekan di awal bagian, lalu tekan lagi di akhirnya |
 | S | Simpan gambar |
 | B | Tambah penanda |
 | N dan P | Video berikutnya dan sebelumnya |
 | [ dan ] | Perlambat dan percepat |
+| { dan } | Sedikit lebih lambat dan lebih cepat |
 | = | Kecepatan normal |
 | V | Teks film hidup atau mati |
 | A | Ganti trek suara |
+| Shift+A | Ganti perangkat suara |
+| G dan H | Teks film lebih awal dan lebih lambat |
+| J dan K | Suara lebih awal dan lebih lambat |
+| Alt+↑ dan Alt+↓ | Naikkan dan turunkan teks film |
+| Alt+→ dan Alt+← | Perbesar dan perkecil teks film |
+| Ctrl+W | Hentikan dan tutup video |
+| Ctrl+H | Sembunyikan ZLa seketika. Videonya dijeda, dan nama serta gambarnya tidak terlihat di taskbar |
 | Ctrl+O | Buka video |
 | Ctrl+L | Buka alamat |
+| Ctrl+K | Perangkat jaringan |
+| Ctrl+F | Cari di pustaka |
 | Ctrl+Koma | Pengaturan |
+| Esc | Tutup panel atau keluar dari layar penuh |
 
-Tombol tanpa Ctrl bisa diganti di **Pengaturan > Pintasan**.
+Sebagian besar bisa diganti di **Pengaturan > Pintasan**, juga ke tombol dengan Ctrl, Alt, atau Shift. Esc, Ctrl+O, Ctrl+L, Ctrl+K, Ctrl+F, dan Ctrl+Koma artinya selalu sama.
+
+Keempat ukuran lompatan ada di **Pengaturan > Pemutaran**. Di sana juga ada **Mulai dalam keadaan jeda**, yang membuat video baru menunggu sampai Anda memutarnya.
+
+Tombol media di keyboard atau headset (putar, stop, berikutnya, sebelumnya) tetap bekerja saat ZLa di belakang jendela lain.
 
 ## Teks film dan suara
 
@@ -89,7 +150,11 @@ Hati-hati saat menguatkan volume dengan headphone.
 ```powershell
 zla.exe "D:\Video\Liburan.mp4"
 zla.exe https://contoh.id/video.mp4
+zla.exe "D:\Video\Bagian 1.mp4" "D:\Video\Bagian 2.mp4"
+zla.exe --queue "D:\Video\Bagian 3.mp4"
 ```
+
+`--queue` menambahkan video ke daftar putar tanpa mengganggu yang sedang diputar.
 
 ## Data yang disimpan
 

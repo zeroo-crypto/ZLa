@@ -19,11 +19,12 @@ Flaws in libmpv, FFmpeg or Qt should also be reported to those projects.
 - Passwords written as `user:password@` in an address are removed before the address is saved. A secret in another part of the address, such as `?token=`, is saved with it.
 - Network folders are opened by Windows, which asks for the password itself. ZLa never sees it.
 - ZLa uses the network only when you open an address or a network folder, or look for DLNA devices.
+- A playlist file can point to anything, so ZLa checks every line. Addresses that are not videos, and network computers you have not used in ZLa before, are skipped.
 
 ## Check your download
 
 Releases are not digitally signed yet. From 0.2.2 on, release files are locked: they cannot be replaced after they are published. Download ZLa only from this repository, and compare the checksum with `SHA256SUMS.txt`:
 
 ```powershell
-Get-FileHash .\ZLa-0.2.2-windows-x64-installer.exe
+Get-FileHash .\ZLa-0.3.0-windows-x64-installer.exe
 ```

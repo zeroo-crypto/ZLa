@@ -5,7 +5,7 @@
 # ZLa
 
 **A lightweight video player for Windows with a glass interface inspired by macOS.**<br>
-Free, with no ads and no tracking.
+Free, with no ads, no account and no tracking.
 
 [![Version](https://img.shields.io/github/v/release/zeroo-crypto/ZLa?label=version&color=0a6cf5)](../../releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0a6cf5)](#install)
@@ -13,75 +13,143 @@ Free, with no ads and no tracking.
 
 ### [Download ZLa for Windows](../../releases/latest)
 
-[User guide](docs/USER_GUIDE.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Report a problem](../../issues/new/choose) · [Bahasa Indonesia](README.id.md)
+[User guide](docs/USER_GUIDE.md) · [What's new](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Report a problem](../../issues/new/choose) · [Bahasa Indonesia](README.id.md)
 
-![ZLa playing a video, with glass controls and subtitles](docs/images/player.png)
+![ZLa playing a video, with glass controls and subtitles](docs/images/player.webp)
 
 </div>
 
-> [!NOTE]
-> ZLa is an early version. Expect bugs, and animations that are not finished yet. Reports are welcome.
+| Memory, 1080p60 | Memory, 4K30 | Opens in | Download | Languages |
+| :---: | :---: | :---: | :---: | :---: |
+| **about 280 MB** | **about 365 MB** | **about half a second** | **50 MB** | **3** |
+
+<div align="center"><sub>Measured on one laptop with Intel UHD Graphics. <a href="#performance">See all the numbers</a>.</sub></div>
 
 ## Why ZLa
 
-- **It finds your videos.** On first launch, ZLa offers the folders that hold videos. Only the ones you tick are added.
-- **It is light.** It opens in about 0.3 seconds and uses about 340 MB of RAM while playing 1080p60 on the test laptop.
-- **It moves well.** Menus and panels grow out of their buttons and melt back in, driven by springs like those in macOS and iOS.
-- **It is private.** It works offline. Settings and history never leave your PC.
-- **It speaks your language.** English, Indonesian or Japanese, switched right away without a restart.
+- **Light on your PC.** The graphics chip decodes the video, so 1080p60 takes about 4% of the processor on the test laptop.
+- **The video stays with you.** Shrink it to a small window above your other apps, or keep it playing in a corner while you browse the library.
+- **Your videos, found for you.** On first launch ZLa offers the folders that hold videos. It adds only the ones you tick, and never moves or changes your files.
+- **One panel for picture and sound.** Color, a 10-band equalizer, crop, zoom and rotation sit next to the video, and you see each change right away.
+- **Private.** Library, history and settings stay on your PC. ZLa goes online only when you open an address or a network device.
+- **Yours to adjust.** Light or dark, eight themes, your own colors, adjustable glass, and shortcuts you can change.
 
-## Screenshots
+## A closer look
 
-| Library, dark | Library, light |
-| --- | --- |
-| ![Library in dark mode](docs/images/library-dark.png) | ![Library in light mode](docs/images/library-light.png) |
-| **Color panel** | **Sound panel** |
-| ![Color panel with presets and sliders](docs/images/panel-color.png) | ![Sound panel with a 10-band equalizer](docs/images/panel-sound.png) |
-| **First launch: choose which folders to add** | **Themes, accent and background colors** |
-| ![Welcome sheet that lists video folders](docs/images/welcome.png) | ![Appearance settings with eight themes](docs/images/settings.png) |
+### Your library
 
-## Features
+Thumbnails, moving previews, search and sorting. The video you were watching waits at the top, at the moment you left it.
+
+| Dark | Light |
+| :---: | :---: |
+| ![Library in dark mode, with continue watching at the top](docs/images/library-dark.webp) | ![Library in light mode](docs/images/library-light.webp) |
+
+### Keep watching while you do something else
+
+Press **I** for a mini player that stays above other windows. Or click the back button, and the video moves to the corner of the library.
+
+| Mini player | In the corner of the library |
+| :---: | :---: |
+| ![The mini player with its buttons](docs/images/mini-player.webp) | ![A video playing in the corner of the library](docs/images/watch-while-browsing.webp) |
+
+### Adjust the picture and the sound
+
+Start from a preset or move the sliders. Hold **Compare** to see the original colors again.
+
+| Color | Sound |
+| :---: | :---: |
+| ![Color panel with the Vivid preset](docs/images/color.webp) | ![Sound panel with a 10-band equalizer](docs/images/sound.webp) |
+| **Shape and precise control** | **Playlists** |
+| ![Video panel with crop, zoom, rotate and flip](docs/images/picture-shape.webp) | ![Playlist panel next to a video](docs/images/playlist.webp) |
+
+### Make it yours
+
+Pick one of eight themes, or choose the accent color, background color and glass yourself.
+
+![Appearance settings with eight themes](docs/images/themes.webp)
+
+## Performance
+
+Measured with the released 0.3.0 files on one laptop: Windows 11, Intel UHD Graphics, hardware decoding on.
+
+| What ZLa is doing | Memory (RAM) | Processor | Graphics chip |
+| --- | ---: | ---: | ---: |
+| Library, empty | 220–236 MB | 0% | – |
+| Library with 12 videos, idle | 280–322 MB | 0% | – |
+| Playing 1080p at 60 fps, H.264 | 277 MB | 3.7% | 21.5% |
+| The same, with the controls showing | 274 MB | 5.0% | 26.1% |
+| Playing 4K at 30 fps, H.265 | 365 MB | 1.7% | 18.1% |
+| The same, with the controls showing | 355 MB | 4.1% | 31.4% |
+
+- **Smoothness:** in our tests, 1080p60 played at 58 to 60 frames per second, also with a panel or Settings open.
+- **Opening:** the window appears in 0.3 to 0.7 seconds.
+- **Size:** 50 MB to download as an installer, 164 MB on disk.
+- **Heavier cases:** flipping a video doubles the work of the graphics chip, to 44% for 1080p60. Memory reached 412 MB with a video playing in the corner of the library.
+
+Memory is the private memory of the ZLa process. Your numbers will differ with your PC and your videos.
+
+## Everything it does
 
 | Area | What you get |
 | --- | --- |
-| **Playback** | MP4, MKV, AVI, MOV, WebM and more. H.264, H.265, VP9 and AV1, with hardware decoding and speeds from 0.25x to 4x |
-| **Library** | Thumbnails, moving previews, search, sorting, playlist, and continue watching |
-| **Subtitles and audio** | Pick tracks, load SRT or ASS files, and shift their timing |
-| **Color** | Brightness, contrast, saturation, hue, gamma and presets. Hold a button to compare with the original |
+| **Formats** | MP4, MKV, AVI, MOV, WebM and more. H.264, H.265, VP9 and AV1, with hardware decoding |
+| **Playback** | Speeds from 0.25x to 4x, four skip lengths, chapters, go to a time, and continue where you stopped |
+| **Precise control** | A-B repeat, frame stepping, bookmarks and snapshots |
+| **Mini player** | A small window above other apps, or a video in the corner of the library |
+| **Library** | Thumbnails, moving previews, search and sorting. New videos in your folders appear on their own |
+| **Playlists** | Several playlists with names, shuffle, repeat all, search, and M3U, M3U8 and XSPF files |
+| **Picture** | Brightness, contrast, saturation, hue, gamma and presets. Crop, zoom, rotate, flip, aspect ratio, and removing jagged lines |
+| **Window** | Takes the shape of the video, also for upright phone videos |
 | **Sound** | 10-band equalizer, volume boost up to 200%, clearer dialogue, and volume leveling |
+| **Subtitles and audio** | Pick tracks, load SRT or ASS files, shift their timing, and move or resize the text |
 | **Network** | HTTP, HLS, DASH, RTSP, RTMP, FTP, Windows shares and DLNA devices |
-| **Precise control** | A-B repeat, frame stepping, bookmarks, snapshots, and shortcuts you can change |
-| **Appearance** | Light or dark, eight themes, your own accent and background colors, adjustable glass |
-| **Languages** | English, Indonesian and Japanese |
+| **Windows** | Opens videos from File Explorer in the ZLa that is already open, and follows the media keys on keyboards and headsets |
+| **Languages** | English, Indonesian and Japanese, switched without a restart |
+
+### Shortcuts to start with
+
+| Key | Action | Key | Action |
+| --- | --- | --- | --- |
+| **Space** | Play or pause | **I** | Mini player |
+| **← →** | Skip back and forward | **F** | Full screen |
+| **↑ ↓** | Volume | **S** | Save a snapshot |
+| **[ ]** | Slower and faster | **Ctrl+G** | Go to a time |
+
+The [user guide](docs/USER_GUIDE.md#keyboard-shortcuts) lists them all.
 
 ## Install
 
 You need Windows 10 (1809 or later) or Windows 11, 64-bit. The minimum RAM we aim for is 6 GB.
 
-1. Open the [latest release](../../releases/latest) and download `ZLa-…-windows-x64-installer.exe`.
+1. Open the [latest release](../../releases/latest) and download `ZLa-0.3.0-windows-x64-installer.exe`.
 2. Run it and follow the steps. No administrator rights needed.
 
-Prefer not to install? Download the `.zip`, extract it anywhere, and run `zla.exe`.
+**Updating?** Close ZLa and run the new installer. Your library, history and settings stay.
+
+**Prefer not to install?** Download the `.zip`, extract it anywhere, and run `zla.exe`.
 
 <details>
 <summary><b>Windows says "Windows protected your PC"?</b></summary>
 
 <br>
 
-This appears because ZLa does not have a digital signature yet. Those certificates cost money. If you downloaded the file from this repository's Releases page, click **More info**, then **Run anyway**. To make sure the file is intact, compare its checksum with `SHA256SUMS.txt`:
+This appears because ZLa does not have a digital signature yet. Those certificates cost money. If you downloaded the file from this repository's Releases page, first compare its checksum with `SHA256SUMS.txt` to make sure it is intact:
 
 ```powershell
-Get-FileHash .\ZLa-0.2.2-windows-x64-installer.exe
+Get-FileHash .\ZLa-0.3.0-windows-x64-installer.exe
 ```
+
+If they match, click **More info**, then **Run anyway**.
 
 </details>
 
-## Known limits
+## Good to know
 
-- Tested on one laptop only, with Windows 11 and Intel UHD Graphics. Windows 10 and other graphics cards are untested.
-- The Japanese translation has not been checked by a native speaker yet. Corrections are welcome.
-- The AI tab just says "Coming later". There is no AI code in the app.
+- ZLa is an early version, so expect some bugs.
+- It has been tested on one laptop only. Windows 10, and AMD or NVIDIA graphics, are untested.
 - YouTube and other streaming sites are not supported. **Open address** needs a link that points to the video itself.
+- The AI tab just says "Coming later". There is no AI code in the app.
+- The Japanese translation has not been checked by a native speaker yet.
 
 Reports from other PCs help a lot. Please [open an issue](../../issues/new/choose).
 
@@ -90,9 +158,10 @@ Reports from other PCs help a lot. Please [open an issue](../../issues/new/choos
 | Document | What it covers |
 | --- | --- |
 | [User guide](docs/USER_GUIDE.md) | Using ZLa, shortcuts, and fixes for common problems |
-| [Helping out](CONTRIBUTING.md) | How to report problems, suggest features and correct translations |
+| [Changelog](CHANGELOG.md) | What changed in each version |
 | [Roadmap](ROADMAP.md) | What is done, what comes next, and what is on hold |
 | [Security](SECURITY.md) | What ZLa stores, when it uses the network, and how to report a flaw |
+| [Helping out](CONTRIBUTING.md) | How to report problems, suggest features and correct translations |
 
 ## License
 

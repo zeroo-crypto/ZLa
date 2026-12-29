@@ -13,9 +13,17 @@ This is a direction, not a promise. There are no dates. Ideas are welcome in [Is
 
 - English, Indonesian and Japanese, with English as the default
 
+## Done in 0.3.0
+
+- Glass that bends and reflects, and Settings inside the main window
+- Mini player, and a video that keeps playing over the library
+- A window that takes the shape of the video, with crop, rotate, flip, zoom, aspect ratio and deinterlacing
+- Several playlists, playlist files, and one window for every video
+- Chapters, media keys and more shortcuts
+
 ## Next: closer to VLC, step by step
 
-- **Picture**: crop, rotate, aspect ratio, deinterlacing, 360° video and HDR
+- **Picture**: 360° video and HDR
 - **Sound**: compressor, spatializer, passthrough and visualizations
 - **Sources**: CD and Blu-ray, webcams and capture cards
 - **Output**: recording, conversion, streaming server and Chromecast
