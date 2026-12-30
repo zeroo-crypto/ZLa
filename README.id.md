@@ -32,7 +32,7 @@ Gratis, tanpa iklan, tanpa akun, dan tidak mengirim data tontonan Anda.
 - **Videonya ditemukan sendiri.** Saat pertama dibuka, ZLa menawarkan folder berisi video. Hanya yang Anda centang yang ditambahkan, dan berkasnya tidak dipindah atau diubah.
 - **Gambar dan suara diatur di satu panel.** Warna, equalizer 10 pita, potong, perbesar, dan putar ada di samping videonya, dan hasilnya langsung terlihat.
 - **Privat.** Pustaka, riwayat, dan setelan hanya disimpan di laptop Anda. ZLa memakai jaringan hanya saat Anda membuka alamat atau perangkat jaringan.
-- **Bisa diatur sesuai selera.** Terang atau gelap, delapan tema, warna sendiri, kebeningan kaca, dan pintasan keyboard.
+- **Bisa diatur sesuai selera.** Terang atau gelap, delapan tema, warna sendiri, kebeningan kaca, bilah samping yang memantulkan video atau tembus ke desktop, dan pintasan keyboard.
 
 ## Lihat lebih dekat
 
@@ -111,6 +111,7 @@ Angka RAM adalah memori yang dipakai ZLa sendiri (*private memory*). Hasil di la
 | **Format** | MP4, MKV, AVI, MOV, WebM, dan lainnya. H.264, H.265, VP9, dan AV1, dengan dekode perangkat keras |
 | **Memutar** | Kecepatan 0,25x sampai 4x, empat jarak lompat, bab, lompat ke waktu, dan lanjut dari tempat Anda berhenti |
 | **Kontrol teliti** | Ulang A-B, maju per bingkai, penanda, dan simpan gambar |
+| **Folder dan lagu** | Memutar folder atau subfolder dari bilah samping atau File Explorer. Berkas lagu (MP3, M4A, FLAC, WAV, dan lainnya) juga bisa diputar |
 | **Pemutar mini** | Jendela kecil di atas aplikasi lain, atau video di sudut pustaka |
 | **Pustaka** | Gambar kecil, cuplikan bergerak, pencarian, dan urutan. Video baru di folder Anda muncul sendiri |
 | **Daftar putar** | Beberapa daftar bernama, acak, ulangi semua, pencarian, dan berkas M3U, M3U8, serta XSPF |

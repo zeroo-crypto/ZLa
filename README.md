@@ -32,7 +32,7 @@ Free, with no ads, no account and no tracking.
 - **Your videos, found for you.** On first launch ZLa offers the folders that hold videos. It adds only the ones you tick, and never moves or changes your files.
 - **One panel for picture and sound.** Color, a 10-band equalizer, crop, zoom and rotation sit next to the video, and you see each change right away.
 - **Private.** Library, history and settings stay on your PC. ZLa goes online only when you open an address or a network device.
-- **Yours to adjust.** Light or dark, eight themes, your own colors, adjustable glass, and shortcuts you can change.
+- **Yours to adjust.** Light or dark, eight themes, your own colors, adjustable glass, a sidebar that reflects your videos or shows your desktop, and shortcuts you can change.
 
 ## A closer look
 
@@ -112,6 +112,7 @@ Memory is the private memory of the ZLa process. Your numbers will differ with y
 | **Mini player** | A small window above other apps, or a video in the corner of the library |
 | **Library** | Thumbnails, moving previews, search and sorting. New videos in your folders appear on their own |
 | **Playlists** | Several playlists with names, shuffle, repeat all, search, and M3U, M3U8 and XSPF files |
+| **Folders and music** | Play a folder or subfolder from the sidebar or File Explorer. Music files (MP3, M4A, FLAC, WAV and more) play too |
 | **Picture** | Brightness, contrast, saturation, hue, gamma and presets. Crop, zoom, rotate, flip, aspect ratio, and removing jagged lines |
 | **Window** | Takes the shape of the video, also for upright phone videos |
 | **Sound** | 10-band equalizer, volume boost up to 200%, clearer dialogue, and volume leveling |

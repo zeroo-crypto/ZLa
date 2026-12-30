@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.3.3 (30 December 2026)
+
+### Added
+
+- Right-click a folder in the sidebar to play it or add it to the playlist. The installer adds the same choices to the File Explorer folder menu.
+- Music files (MP3, M4A, FLAC, WAV and more) can be opened and played. The library still lists videos only.
+- Subfolders: the sidebar can unfold them, and a folder can show all videos together or by subfolder.
+
+### Changed
+
+- Choose the sidebar glass in Settings: a reflection of your videos, or see-through to your desktop on Windows 11. Video info and Open address are see-through too.
+- The folder finder and the mini player buttons are glass too.
+- The highlight in the sidebar slides between rows.
+- The mini player timeline is shorter, and its handle has the same glass lens as the large window.
+- ZLa uses less memory, and returns what a video used a few seconds after you close it or stop pointing at it.
+- 4K videos use much less memory, also when they resume from the middle. Smooth color gradients now applies to videos up to 2560 pixels wide.
+- When you leave ZLa idle without a video, it hands unused memory back to Windows.
+
+### Fixed
+
+- The sidebar reflection now shows the wide picture at the top of the library.
+- Opening a file while ZLa was running could sometimes open a second window.
+
 ## 0.3.1 (29 December 2026)
 
 ### Changed

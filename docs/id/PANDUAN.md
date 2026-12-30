@@ -2,7 +2,7 @@
 
 [English](../USER_GUIDE.md)
 
-Panduan ini untuk versi 0.3.0 dan memakai label bahasa Indonesia.
+Panduan ini untuk versi 0.3.3 dan memakai label bahasa Indonesia.
 
 ## Mengganti bahasa
 
@@ -14,6 +14,8 @@ Bahasa juga ditanyakan di installer dan di kotak sambutan saat ZLa pertama kali 
 
 - Seret video ke jendela ZLa, atau tekan **Ctrl+O**.
 - Dari File Explorer: klik kanan videonya, **Buka dengan**, lalu **ZLa**. Kalau ZLa sudah terbuka, videonya diputar di jendela yang sama. Beberapa berkas yang dibuka bersamaan menjadi satu daftar putar.
+- Memutar satu folder: klik kanan foldernya di File Explorer, lalu pilih **Play with ZLa** (di Windows 11 ada di **Tampilkan opsi lainnya**). Tulisannya mengikuti bahasa installer.
+- Berkas lagu (MP3, M4A, FLAC, WAV, dan lainnya) dibuka dengan cara yang sama. Lagu tidak didaftar di pustaka.
 - Dari internet atau folder jaringan: tekan **Ctrl+L** dan tempel alamatnya.
 - Dari TV box, NAS, atau komputer lain (DLNA): tombol **+** di pustaka, lalu **Perangkat jaringan…**.
 
@@ -36,6 +38,7 @@ Video baru di folder itu muncul sendiri. Menghapus video dari pustaka tidak meng
 - **Cari dan urutkan**: menurut nama, tanggal, ukuran, atau durasi.
 - **Cuplikan bergerak**: arahkan kursor ke gambar videonya.
 - **Klik kanan** sebuah video untuk menambahkannya ke daftar putar, menandainya sudah ditonton, atau membuka lokasinya.
+- **Folder**: klik kanan folder di bilah samping untuk memutar semuanya atau menambahkannya ke daftar putar. Folder yang punya subfolder bisa dibuka di bilah samping, dan halamannya bisa menampilkan **Semua video jadi satu** atau **Per subfolder**.
 
 ## Daftar putar
 
@@ -86,6 +89,8 @@ Jendela dan pemutar mini mengikuti bentuk yang baru, dan gambar yang disimpan sa
 ## Mengganti tampilan
 
 Buka **Pengaturan > Tampilan**. Pilih salah satu tema siap pakai, atau atur sendiri warna aksen (warna tombol dan pilihan), warna latar, dan kebeningan kacanya. Untuk kembali ke awal: **Pengaturan > Umum > Kembalikan semua setelan**.
+
+Di **Kaca bilah samping**, pilih **Pantulan** (video Anda terpantul di kacanya) atau **Tembus ke desktop** (Windows 11).
 
 ## Pintasan keyboard
 

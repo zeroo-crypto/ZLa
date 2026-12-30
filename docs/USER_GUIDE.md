@@ -2,7 +2,7 @@
 
 [Bahasa Indonesia](id/PANDUAN.md)
 
-This guide describes version 0.3.0. Version 0.1.0 works the same way, but its labels are in Indonesian. The [Indonesian guide](id/PANDUAN.md) shows them.
+This guide describes version 0.3.3. Version 0.1.0 works the same way, but its labels are in Indonesian. The [Indonesian guide](id/PANDUAN.md) shows them.
 
 ## Change the language
 
@@ -14,6 +14,8 @@ The installer and the first-launch sheet also ask for the language.
 
 - Drag a video onto the ZLa window, or press **Ctrl+O**.
 - From File Explorer: right-click the video, choose **Open with**, then **ZLa**. If ZLa is already open, the video plays in the same window. Open several files at once and they become one playlist.
+- Play a whole folder: right-click it in File Explorer and choose **Play with ZLa** (under **Show more options** on Windows 11).
+- Music files (MP3, M4A, FLAC, WAV and more) open the same way. They are not listed in the library.
 - From the internet or a network folder: press **Ctrl+L** and paste the address.
 - From a TV box, NAS or another computer (DLNA): click **+** in the library, then **Network devices…**.
 
@@ -41,6 +43,7 @@ New videos in those folders appear on their own. Removing a video from the libra
 - **Search and sort**: by name, date, size or length.
 - **Moving preview**: point at a thumbnail.
 - **Right-click** a video to add it to the playlist, mark it as watched, or show it in File Explorer.
+- **Folders**: right-click a folder in the sidebar to play all of it or add it to the playlist. A folder with subfolders can be unfolded in the sidebar, and its page can show **All videos together** or **By subfolder**.
 
 ## Playlists
 
@@ -104,6 +107,8 @@ The window and the mini player follow the new shape, and snapshots are saved the
 ## Change the look
 
 Open **Settings > Appearance**. Pick one of the themes, or set the accent color, background color and glass yourself. To go back to the defaults, use **Settings > General > Reset all settings**. The language stays as it is.
+
+Under **Sidebar glass**, choose **Reflection** (your videos show in the glass) or **See-through to desktop** (Windows 11).
 
 ## Keyboard shortcuts
 
