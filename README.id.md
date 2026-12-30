@@ -21,13 +21,13 @@ Gratis, tanpa iklan, tanpa akun, dan tidak mengirim data tontonan Anda.
 
 | RAM, 1080p60 | RAM, 4K30 | Terbuka dalam | Unduhan | Bahasa |
 | :---: | :---: | :---: | :---: | :---: |
-| **sekitar 280 MB** | **sekitar 365 MB** | **sekitar setengah detik** | **50 MB** | **3** |
+| **sekitar 220 MB** | **sekitar 310 MB** | **sekitar setengah detik** | **50 MB** | **3** |
 
 <div align="center"><sub>Diukur di satu laptop dengan Intel UHD Graphics. <a href="#beban-di-laptop">Lihat semua angkanya</a>.</sub></div>
 
 ## Kenapa ZLa
 
-- **Ringan.** Videonya diolah chip grafis, jadi 1080p60 hanya memakai sekitar 4% prosesor di laptop penguji.
+- **Ringan.** Videonya diolah chip grafis, jadi 1080p60 hanya memakai kurang dari 6% prosesor di laptop penguji.
 - **Videonya ikut Anda.** Kecilkan menjadi jendela mini di atas aplikasi lain, atau biarkan jalan di sudut selagi Anda membuka pustaka.
 - **Videonya ditemukan sendiri.** Saat pertama dibuka, ZLa menawarkan folder berisi video. Hanya yang Anda centang yang ditambahkan, dan berkasnya tidak dipindah atau diubah.
 - **Gambar dan suara diatur di satu panel.** Warna, equalizer 10 pita, potong, perbesar, dan putar ada di samping videonya, dan hasilnya langsung terlihat.
@@ -86,23 +86,23 @@ Pilih satu dari delapan tema, atau tentukan sendiri warna aksen, warna latar, da
 
 ## Beban di laptop
 
-Diukur dengan berkas rilis 0.3.0 di satu laptop: Windows 11, Intel UHD Graphics, dekode perangkat keras menyala.
+Diukur dengan berkas rilis 0.3.3 di satu laptop: Windows 11, Intel UHD Graphics, dekode perangkat keras menyala.
 
 | Yang dikerjakan ZLa | RAM | Prosesor | Chip grafis |
 | --- | ---: | ---: | ---: |
-| Pustaka kosong | 220–236 MB | 0% | – |
-| Pustaka berisi 12 video, diam | 280–322 MB | 0% | – |
-| Memutar 1080p 60 fps, H.264 | 277 MB | 3,7% | 21,5% |
-| Sama, dengan kontrol tampil | 274 MB | 5,0% | 26,1% |
-| Memutar 4K 30 fps, H.265 | 365 MB | 1,7% | 18,1% |
-| Sama, dengan kontrol tampil | 355 MB | 4,1% | 31,4% |
+| Pustaka kosong | 137–139 MB | 0% | – |
+| Pustaka berisi 12 video, diam | 165–216 MB | 0% | – |
+| Memutar 1080p 60 fps, H.264 | 220 MB | 1,7% | 20,5% |
+| Sama, dengan kontrol tampil | 220 MB | 2,9% | 27,2% |
+| Memutar 4K 30 fps, H.265 | 304 MB | 1,3% | 18,9% |
+| Sama, dengan kontrol tampil | 304 MB | 3,6% | 31,3% |
 
 - **Kelancaran:** dalam uji kami, 1080p60 berjalan 58 sampai 60 gambar per detik, juga saat panel atau Pengaturan terbuka.
-- **Waktu buka:** jendelanya muncul dalam 0,3 sampai 0,7 detik.
+- **Waktu buka:** jendelanya muncul dalam 0,4 sampai 0,7 detik.
 - **Ukuran:** unduhan installer 50 MB, dan 164 MB setelah terpasang.
-- **Yang lebih berat:** mencerminkan video membuat chip grafis bekerja dua kali lipat, 44% untuk 1080p60. RAM pernah mencapai 412 MB saat video jalan di sudut pustaka.
+- **Yang lebih berat:** mencerminkan video membuat chip grafis bekerja dua kali lipat, 44% untuk 1080p60 (diukur di 0.3.0).
 
-Angka RAM adalah memori yang dipakai ZLa sendiri (*private memory*). Hasil di laptop Anda bisa berbeda, tergantung perangkat dan videonya.
+Angka RAM adalah memori yang dipakai ZLa sendiri (*private memory*). Angka Pustaka yang lebih tinggi adalah saat spanduk "Lanjutkan menonton" tampil. Kalau ZLa didiamkan tanpa video, RAM yang tidak dipakai diserahkan ke Windows, sehingga Task Manager menampilkan angka yang jauh lebih kecil. Hasil di laptop Anda bisa berbeda, tergantung perangkat dan videonya.
 
 ## Semua yang bisa dilakukan
 

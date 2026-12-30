@@ -21,13 +21,13 @@ Free, with no ads, no account and no tracking.
 
 | Memory, 1080p60 | Memory, 4K30 | Opens in | Download | Languages |
 | :---: | :---: | :---: | :---: | :---: |
-| **about 280 MB** | **about 365 MB** | **about half a second** | **50 MB** | **3** |
+| **about 220 MB** | **about 310 MB** | **about half a second** | **50 MB** | **3** |
 
 <div align="center"><sub>Measured on one laptop with Intel UHD Graphics. <a href="#performance">See all the numbers</a>.</sub></div>
 
 ## Why ZLa
 
-- **Light on your PC.** The graphics chip decodes the video, so 1080p60 takes about 4% of the processor on the test laptop.
+- **Light on your PC.** The graphics chip decodes the video, so 1080p60 takes less than 6% of the processor on the test laptop.
 - **The video stays with you.** Shrink it to a small window above your other apps, or keep it playing in a corner while you browse the library.
 - **Your videos, found for you.** On first launch ZLa offers the folders that hold videos. It adds only the ones you tick, and never moves or changes your files.
 - **One panel for picture and sound.** Color, a 10-band equalizer, crop, zoom and rotation sit next to the video, and you see each change right away.
@@ -84,23 +84,23 @@ Pick one of eight themes, or choose the accent color, background color and glass
 
 ## Performance
 
-Measured with the released 0.3.0 files on one laptop: Windows 11, Intel UHD Graphics, hardware decoding on.
+Measured with the released 0.3.3 files on one laptop: Windows 11, Intel UHD Graphics, hardware decoding on.
 
 | What ZLa is doing | Memory (RAM) | Processor | Graphics chip |
 | --- | ---: | ---: | ---: |
-| Library, empty | 220–236 MB | 0% | – |
-| Library with 12 videos, idle | 280–322 MB | 0% | – |
-| Playing 1080p at 60 fps, H.264 | 277 MB | 3.7% | 21.5% |
-| The same, with the controls showing | 274 MB | 5.0% | 26.1% |
-| Playing 4K at 30 fps, H.265 | 365 MB | 1.7% | 18.1% |
-| The same, with the controls showing | 355 MB | 4.1% | 31.4% |
+| Library, empty | 137–139 MB | 0% | – |
+| Library with 12 videos, idle | 165–216 MB | 0% | – |
+| Playing 1080p at 60 fps, H.264 | 220 MB | 1.7% | 20.5% |
+| The same, with the controls showing | 220 MB | 2.9% | 27.2% |
+| Playing 4K at 30 fps, H.265 | 304 MB | 1.3% | 18.9% |
+| The same, with the controls showing | 304 MB | 3.6% | 31.3% |
 
 - **Smoothness:** in our tests, 1080p60 played at 58 to 60 frames per second, also with a panel or Settings open.
-- **Opening:** the window appears in 0.3 to 0.7 seconds.
+- **Opening:** the window appears in 0.4 to 0.7 seconds.
 - **Size:** 50 MB to download as an installer, 164 MB on disk.
-- **Heavier cases:** flipping a video doubles the work of the graphics chip, to 44% for 1080p60. Memory reached 412 MB with a video playing in the corner of the library.
+- **Heavier cases:** flipping a video doubles the work of the graphics chip, to 44% for 1080p60 (measured with 0.3.0).
 
-Memory is the private memory of the ZLa process. Your numbers will differ with your PC and your videos.
+Memory is the private memory of the ZLa process. The higher library number is with the "Continue watching" banner showing. When ZLa is left idle without a video, it hands unused memory back to Windows, so Task Manager shows much less than this. Your numbers will differ with your PC and your videos.
 
 ## Everything it does
 
